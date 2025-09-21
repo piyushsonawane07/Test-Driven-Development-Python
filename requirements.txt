@@ -1,0 +1,7 @@
+fastapi[standard]
+spacy
+selenium
+pytest
+httpx
+sqlalchemy 
+alembic

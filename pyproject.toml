@@ -1,0 +1,16 @@
+[project]
+name = "tdd-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "en-core-web-sm",
+    "fastapi[standard]>=0.116.2",
+    "pytest>=8.4.2",
+    "selenium>=4.35.0",
+    "spacy>=3.8.7",
+]
+
+[tool.uv.sources]
+en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0.tar.gz" }
