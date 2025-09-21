@@ -1,7 +1,7 @@
 import random
 
 def test_create_task(client):
-    response = client.post("/tasks", json={"id": random.randint(10, 99), "title": "Task"})
+    response = client.post("/tasks", json={"title": "Task"})
     assert response.status_code == 201
     data = response.json()
     assert data["title"] == "Task"
