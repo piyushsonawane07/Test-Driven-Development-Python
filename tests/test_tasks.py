@@ -54,3 +54,6 @@ def test_delete_task(client):
     get_response = client.get(f"/tasks/{task_id}")
     assert get_response.status_code == 404
 
+def test_create_task_with_invalid_data(client):
+    response = client.post("/tasks", json={"title": ""})
+    assert response.status_code == 422
